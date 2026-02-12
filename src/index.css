@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+/* FIX horizontal scroll (geser kiri/kanan) */
+html, body {
+  width: 100%;
+  overflow-x: clip;   /* lebih “tegas” dari hidden untuk kasus transform/marquee */
+}
+
+#root {
+  width: 100%;
+  overflow-x: clip;
+}
+
+/* Optional tapi sering membantu */
+* {
+  box-sizing: border-box;
+}
+
+img, video, svg {
+  max-width: 100%;
+  height: auto;
+}
+
